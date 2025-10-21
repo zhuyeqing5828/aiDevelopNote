@@ -1,1 +1,43 @@
+# IDE and editor files
 .vs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Obsidian configuration and cache
+.obsidian/
+.trash/
+
+# Claude Code configuration
+.claude/
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
+
+# Backup files
+*.bak
+*.backup
+
+# System files
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Icon?
+
+# Package files
+node_modules/
+*.tgz
+*.tar.gz
