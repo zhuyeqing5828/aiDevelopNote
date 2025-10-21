@@ -273,4 +273,3 @@ data: [DONE]
 
 ## 相关链接
 - [官方文档](https://platform.openai.com/docs/api-reference)
-- [API密钥管理](https://platform.openai.com/account/api-keys)
